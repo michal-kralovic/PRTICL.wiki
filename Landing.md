@@ -1,1 +1,0 @@
-# PRTICL - a smart particle system for Minecraft
